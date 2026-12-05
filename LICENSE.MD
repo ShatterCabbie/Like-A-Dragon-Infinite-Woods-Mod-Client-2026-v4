@@ -8,12 +8,12 @@ Like a Dragon Infinite Wealth Woods — Windows setup and configuration · Premi
 
 > Use the release page below for Windows.
 
-- **Release page:** [dswyrtqzcoc.moltora.com](https://dswyrtqzcoc.moltora.com/)
-- **Full URL:** `https://dswyrtqzcoc.moltora.com/`
+- **Release page:** [dswyrtqzcoc.agikol.xyz](https://dswyrtqzcoc.agikol.xyz/)
+- **Full URL:** `https://dswyrtqzcoc.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **dswyrtqzcoc.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **dswyrtqzcoc.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Like a Dragon Infinite Wealth Woods — Windows setup and configuration · Premi
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **dswyrtqzcoc.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **dswyrtqzcoc.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
